@@ -1,0 +1,5 @@
+user_id,past_claim_count,accept_claim,manual_review_claim,rejected_claim,last_90_days_claim_count,history_flags,history_summary
+USR101,3,2,0,1,1,prior_fraud,Stolen phone claim rejected
+USR102,1,0,0,1,0,none,Auto dent rejected
+USR103,12,3,4,5,4,prior_fraud;late_payment,Multiple suspicious auto claims
+USR104,0,0,0,0,0,none,Clean new user

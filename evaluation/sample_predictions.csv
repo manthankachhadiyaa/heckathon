@@ -1,0 +1,5 @@
+claim_id,ground_truth_status,predicted_status
+CLM001,not_enough_information,not_enough_information
+CLM002,not_enough_information,not_enough_information
+CLM003,supported,supported
+CLM004,supported,not_enough_information

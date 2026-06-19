@@ -1,0 +1,31 @@
+{
+  "data_paths": {
+    "claims_csv": "data/claims.csv",
+    "user_history_csv": "data/user_history.csv",
+    "evidence_requirements_csv": "data/evidence_requirements.csv",
+    "image_dir": "data/images",
+    "output_csv": "output.csv",
+    "evaluation_metrics": "evaluation/metrics.json"
+  },
+  "image_validation": {
+    "allowed_extensions": [".jpg", ".jpeg", ".png"],
+    "min_width": 200,
+    "min_height": 200,
+    "max_file_size_mb": 10.0
+  },
+  "damage_detection": {
+    "edge_threshold_low": 50,
+    "edge_threshold_high": 150,
+    "min_damage_contour_area": 100
+  },
+  "risk_analysis": {
+    "fraud_history_weight": 0.5,
+    "amount_deviation_weight": 0.3,
+    "user_rating_weight": 0.2,
+    "high_risk_threshold": 0.7
+  },
+  "decision_engine": {
+    "auto_approve_threshold": 0.4,
+    "auto_reject_threshold": 0.8
+  }
+}

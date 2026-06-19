@@ -1,0 +1,5 @@
+claim_id,user_id,claim_amount,claim_type,date,images,ground_truth_status
+CLM001,USR101,1500.00,Auto Damage,2026-06-15,car_bumper.jpg;car_scratch.jpg,not_enough_information
+CLM002,USR102,45000.00,Property Damage,2026-06-16,roof_leak.jpg,not_enough_information
+CLM003,USR103,250.00,Auto Damage,2026-06-17,windshield.jpg,supported
+CLM004,USR104,800.00,Property Damage,2026-06-18,broken_window.jpg,supported

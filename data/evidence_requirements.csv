@@ -1,0 +1,6 @@
+claim_object,issue_type,minimum_image_evidence
+car,dent,2
+car,scratch,2
+car,crack,1
+laptop,crack,1
+package,torn_packaging,1
